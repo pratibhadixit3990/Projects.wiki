@@ -24,9 +24,9 @@ To help you stay on track, Hyperskill features a detailed Knowledge Map, which c
 A key part of software development is being competent with professional tools, especially with integrated development environments (IDEs). Complete Hyperskill projects inside IntelliJ IDEA Educational Edition and discover development essentials such as file organization, refactorings, build tools, and so much more.
 Become experienced with typical developer workflows while learning Java and gaining familiarity with some of the most useful professional tools you’ll soon be using in your career.
 
+**Above information is in regards to the information available on various sites about Hyperskill
 
-
-[For more information about Hyperskill:](https://hyperskill.org/curriculum)
-
-[For more information about the projects in the repository:(https://github.com/pratibhadixit3990/Projects/blob/master/README.md)
+For more information:
+[About Hyperskill:](https://hi.hyperskill.org/)
+[About projects in this repository:](https://github.com/pratibhadixit3990/Projects/blob/master/README.md)
 
